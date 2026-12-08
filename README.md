@@ -1,7 +1,4 @@
-##### Assignment-7  
-##### Name- Abhimanyu Vashishtha
-##### Rollno- DA25C001
-The Assignment-7.ipnyb contains all the codes related to the assignment7  
+
 #####  Project Summary
 
 This project compared multiple machine learning classifiers — including KNN, SVC, Decision Tree, Random Forest, and XGBoost — using metrics like **Accuracy**, **ROC-AUC**, and **PRC-AP**.  
